@@ -1,0 +1,264 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090b14;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.app {
+    max-width: 850px;
+    min-height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background: #111625;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap: 14px;
+    border-bottom: 1px solid #293147;
+}
+
+.logo, .big-logo {
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+}
+
+.brand h2 {
+    font-size: 21px;
+}
+
+.brand p {
+    color: #929db5;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.online {
+    margin-left: auto;
+    color: #58dfa0;
+    font-size: 13px;
+}
+
+.dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #58dfa0;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.chat-area {
+    flex: 1;
+    padding: 30px 20px;
+}
+
+.welcome {
+    text-align: center;
+    margin: 110px auto 30px;
+    max-width: 480px;
+}
+
+.big-logo {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 25px;
+    box-shadow: 0 0 35px #7667ff55;
+}
+.welcome h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.welcome h2 {
+    color: #a99aff;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #a6b0c5;
+    line-height: 1.7;
+}
+
+.input-area {
+    display: flex;
+    gap: 12px;
+    padding: 20px;
+    border-top: 1px solid #293147;
+}
+
+.input-area input {
+    flex: 1;
+    min-width: 0;
+    background: #202a3c;
+    border: 1px solid #39445d;
+    border-radius: 14px;
+    padding: 16px;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+.input-area input:focus {
+    border-color: #8878ff;
+}
+
+.input-area button {
+    width: 55px;
+    border: none;
+    border-radius: 14px;
+    background: #7667ff;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    color: #78849c;
+    font-size: 12px;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .welcome {
+        margin-top: 75px;
+    }
+}
+.message {
+    max-width: 80%;
+    padding: 14px 18px;
+    border-radius: 16px;
+    margin: 15px 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.user {
+    background: #7667ff;
+    margin-left: auto;
+}
+
+.bot {
+    background: #202a3c;
+    margin-right: auto;
+}
+
+/* ===== DING LOGIN & REGISTER ===== */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #090b14;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: #111625;
+    border: 1px solid #293147;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 35px #7667ff22;
+}
+
+.auth-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+.auth-card h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.auth-card > p {
+    color: #a6b0c5;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 15px;
+    background: #202a3c;
+    border: 1px solid #39445d;
+    border-radius: 12px;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.auth-card input:focus {
+    border-color: #7667ff;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 15px;
+    background: #7667ff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-card button:hover {
+    background: #6252e8;
+    transform: translateY(-2px);
+}
+
+.auth-card a {
+    color: #998aff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-card a:hover {
+    text-decoration: underline;
+}
+
+#message {
+    color: #ff7777;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 25px 20px;
+    }
+}
